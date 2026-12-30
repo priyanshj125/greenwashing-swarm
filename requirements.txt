@@ -1,0 +1,26 @@
+fastapi>=0.110.0
+uvicorn>=0.27.0
+pydantic>=2.6.0
+numpy>=1.24.0
+rank-bm25>=0.2.2
+httpx[socks]>=0.26.0
+networkx>=3.2.0
+neo4j>=5.18.0
+beautifulsoup4>=4.12.0
+pypdf>=4.0.0
+pytesseract>=0.3.10
+Pillow>=10.0.0
+python-multipart>=0.0.9
+pytest>=7.4.0
+
+# Multi-agent orchestration (optional runtime fallback built in)
+langgraph>=0.2.0
+langchain-core>=0.3.0
+
+# LlamaIndex OCR, Readers & Node Parsing (optional runtime fallback built in)
+llama-index-core>=0.11.0
+llama-index-readers-file>=0.2.0
+llama-parse>=0.5.0
+
+# Optional neural embeddings
+# sentence-transformers>=2.2.0

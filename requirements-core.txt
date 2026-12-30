@@ -1,0 +1,12 @@
+fastapi>=0.110
+uvicorn>=0.27
+pydantic>=2.6
+numpy>=1.24
+rank-bm25>=0.2.2
+httpx[socks]>=0.26
+networkx>=3.2
+beautifulsoup4>=4.12
+pypdf>=4.0
+Pillow>=10.0
+python-multipart>=0.0.9
+pytest>=7.4
